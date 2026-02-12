@@ -2,7 +2,7 @@
 
 
 
-A real-time chat application using Vue.js frontend and Python/FastAPI backend with a language model.
+A real-time chat application using Vue.js frontend and Python/FastAPI backend with a language model. Created for experimentation and understanding of frontend stack, thus the LLM is not very powerful as it does not need to be. This application requires 2 terminal windows running simultaneously.
 
 
 
